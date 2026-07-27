@@ -1,0 +1,925 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- ===== META ===== -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Anum Suffa — Software Engineering Undergraduate, UI/UX Enthusiast & Creative Developer. Explore my portfolio, projects, certifications, and leadership journey.">
+    <meta name="keywords" content="Anum Suffa, Software Engineer, Portfolio, Java, Python, MERN, Web Developer, UI UX Designer, GDGoC, JUW">
+    <meta name="author" content="Anum Suffa">
+    <meta name="robots" content="index, follow">
+
+    <!-- ===== OPEN GRAPH ===== -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Anum Suffa — Creative Software Engineer & UI/UX Enthusiast">
+    <meta property="og:description" content="Software Engineering undergraduate passionate about building elegant, user-centered digital experiences.">
+    <meta property="og:image" content="assets/images/profile.jpg">
+    <meta property="og:url" content="https://anumsuffa.dev">
+    <meta property="og:site_name" content="Anum Suffa Portfolio">
+
+    <!-- ===== TWITTER CARDS ===== -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Anum Suffa — Creative Software Engineer & UI/UX Enthusiast">
+    <meta name="twitter:description" content="Software Engineering undergraduate passionate about building elegant, user-centered digital experiences.">
+    <meta name="twitter:image" content="assets/images/profile.jpg">
+
+    <!-- ===== FONTS ===== -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- ===== FAVICON ===== -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%235E2B5C'/%3E%3Ctext x='16' y='22' text-anchor='middle' fill='%23C8A24D' font-size='18' font-family='serif' font-weight='bold'%3EA%3C/text%3E%3C/svg%3E">
+
+    <!-- ===== STRUCTURED DATA ===== -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Anum Suffa",
+        "jobTitle": "Software Engineering Undergraduate",
+        "url": "https://anumsuffa.dev",
+        "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "Karachi",
+            "addressCountry": "Pakistan"
+        },
+        "alumniOf": "Jinnah University for Women",
+        "knowsAbout": ["Java", "Python", "JavaScript", "React", "MySQL", "Web Development"],
+        "description": "Software Engineering undergraduate with hands-on experience in web development, Java, Python, MySQL, and currently learning the MERN Stack."
+    }
+    </script>
+
+    <title>Anum Suffa — Creative Software Engineer &amp; UI/UX Enthusiast</title>
+
+    <!-- ===== STYLESHEET ===== -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ============================================================ -->
+    <!-- BACKGROUND DECORATIVE ELEMENTS                              -->
+    <!-- ============================================================ -->
+    <div class="bg-grain"></div>
+    <div class="bg-blob bg-blob-1"></div>
+    <div class="bg-blob bg-blob-2"></div>
+    <div class="bg-blob bg-blob-3"></div>
+    <div class="bg-circle bg-circle-1"></div>
+    <div class="bg-circle bg-circle-2"></div>
+    <div class="bg-circle bg-circle-3"></div>
+    <div class="bg-circle bg-circle-4"></div>
+    <div class="bg-orb bg-orb-1"></div>
+    <div class="bg-orb bg-orb-2"></div>
+
+    <!-- ============================================================ -->
+    <!-- NAVIGATION                                                  -->
+    <!-- ============================================================ -->
+    <header class="header" role="banner">
+        <nav class="nav container" role="navigation" aria-label="Main navigation">
+            <a href="#hero" class="nav-logo" aria-label="Home">
+                <span class="nav-logo-text">Anum</span>
+                <span class="nav-logo-dot"></span>
+            </a>
+
+            <ul class="nav-links" id="navLinks" role="menubar">
+                <li role="none"><a href="#about" class="nav-link" role="menuitem"><span class="nav-link-indicator"></span>About</a></li>
+                <li role="none"><a href="#skills" class="nav-link" role="menuitem"><span class="nav-link-indicator"></span>Skills</a></li>
+                <li role="none"><a href="#education" class="nav-link" role="menuitem"><span class="nav-link-indicator"></span>Education</a></li>
+                <li role="none"><a href="#projects" class="nav-link" role="menuitem"><span class="nav-link-indicator"></span>Projects</a></li>
+                <li role="none"><a href="#certifications" class="nav-link" role="menuitem"><span class="nav-link-indicator"></span>Certifications</a></li>
+                <li role="none"><a href="#leadership" class="nav-link" role="menuitem"><span class="nav-link-indicator"></span>Leadership</a></li>
+                <li role="none"><a href="#contact" class="nav-link" role="menuitem"><span class="nav-link-indicator"></span>Contact</a></li>
+            </ul>
+
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation menu" aria-expanded="false">
+                <span class="nav-toggle-line"></span>
+                <span class="nav-toggle-line"></span>
+                <span class="nav-toggle-line"></span>
+            </button>
+        </nav>
+    </header>
+
+    <!-- ============================================================ -->
+    <!-- HERO SECTION                                                -->
+    <!-- ============================================================ -->
+    <section class="hero section" id="hero" aria-label="Hero introduction">
+        <div class="container hero-grid">
+            <div class="hero-content">
+                <p class="hero-greeting animate-fade-up">Hello, I'm</p>
+                <h1 class="hero-name animate-fade-up">
+                    <span class="hero-name-first">Anum</span>
+                    <span class="hero-name-last">Suffa</span>
+                </h1>
+                <p class="hero-title animate-fade-up">Software Engineering Undergraduate</p>
+                <p class="hero-learning animate-fade-up">Currently Learning <span class="highlight-gold">MERN Stack</span></p>
+
+                <div class="hero-typing animate-fade-up" aria-label="Typing animation showing skills">
+                    <span class="typing-label">I'm a </span>
+                    <span class="typing-text" id="typingText"></span>
+                    <span class="typing-cursor">|</span>
+                </div>
+
+                <div class="hero-buttons animate-fade-up">
+                    <a href="#projects" class="btn btn-primary">
+                        <span>View Projects</span>
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+                    </a>
+                    <a href="AnumSuffa-Resume.pdf" class="btn btn-outline" download>
+                        <span>Download Resume</span>
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+                    </a>
+                    <a href="#contact" class="btn btn-ghost">
+                        <span>Contact Me</span>
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 2 11 13"/><path d="M22 2 15 22l-4-9-9-4Z"/></svg>
+                    </a>
+                </div>
+
+                <div class="hero-social animate-fade-up">
+                    <a href="mailto:anamsuffa@gmail.com" class="hero-social-link" aria-label="Email Anum Suffa">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M2 4l10 8 10-8"/></svg>
+                    </a>
+                    <a href="https://linkedin.com/in/anum-suffa" target="_blank" rel="noopener noreferrer" class="hero-social-link" aria-label="LinkedIn profile">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+                    </a>
+                    <a href="tel:+923462605218" class="hero-social-link" aria-label="Phone">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.362 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.338 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                    </a>
+                </div>
+            </div>
+
+            <div class="hero-visual animate-fade-in">
+                <div class="hero-image-frame">
+                    <div class="hero-image-glow"></div>
+                    <div class="hero-image-wrapper">
+                        <img src="profile.jpg" alt="Anum Suffa — Software Engineering Undergraduate" class="hero-image" loading="eager">
+                    </div>
+                    <div class="hero-deco hero-deco-2">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="#C8A24D" opacity="0.6"><path d="M12 2l2.4 7.2H22l-6 4.5 2.4 7.2L12 16.5l-6.4 4.4L8 13.7 2 9.2h7.6z"/></svg>
+                    </div>
+                    <div class="hero-deco hero-deco-3"></div>
+                    <div class="hero-deco hero-deco-4"></div>
+                </div>
+            </div>
+        </div>
+
+        <div class="scroll-indicator" aria-hidden="true">
+            <span class="scroll-text">Scroll</span>
+            <span class="scroll-line"></span>
+        </div>
+    </section>
+
+    <!-- ============================================================ -->
+    <!-- ABOUT SECTION                                               -->
+    <!-- ============================================================ -->
+    <section class="about section" id="about" aria-label="About me">
+        <div class="container">
+            <div class="section-header animate-reveal">
+                <span class="section-tag">About Me</span>
+                <h2 class="section-title">Crafting Code, <span class="text-gold">Building Dreams</span></h2>
+                <div class="section-divider"></div>
+            </div>
+
+            <div class="about-grid">
+                <div class="about-image-wrapper animate-reveal">
+                    <div class="about-image-frame">
+                        <div class="about-image-glow"></div>
+                        <img src="profile.jpg" alt="Anum Suffa — About" class="about-image" loading="lazy">
+                    </div>
+                    <div class="about-exp-badge">
+                        <span class="about-exp-number">3.89</span>
+                        <span class="about-exp-label">CGPA</span>
+                    </div>
+                </div>
+
+                <div class="about-content animate-reveal">
+                    <p class="about-intro">
+                        My journey into the world of software engineering began with a simple curiosity — how does technology actually work? 
+                        That curiosity has evolved into a passionate pursuit of building digital experiences that are not only functional 
+                        but genuinely delightful to use.
+                    </p>
+                    <p>
+                        Currently pursuing my <strong>BS in Software Engineering</strong> at <strong>Jinnah University for Women</strong>, 
+                        I've maintained a <strong class="highlight-gold">CGPA of 3.89/4.0</strong> while actively engaging in projects, 
+                        leadership roles, and community initiatives. My foundation spans <strong>Java, Python, JavaScript, PHP, MySQL</strong>, 
+                        and I'm now diving deep into the <strong>MERN Stack</strong>.
+                    </p>
+                    <p>
+                        What sets me apart is not just my technical aptitude but my belief that great software is born at the intersection 
+                        of <strong>clean code</strong>, <strong>thoughtful design</strong>, and <strong>meaningful user experiences</strong>. 
+                        Whether leading a content team at <strong>GDGoC JUW</strong>, directing productions as <strong>President of the Dramatic Society</strong>, 
+                        or debugging a tough algorithm at 2 AM — I bring the same level of dedication, creativity, and precision.
+                    </p>
+                    <p>
+                        I'm on a mission to become a <strong>full-stack developer</strong> who doesn't just write code, but crafts solutions 
+                        that make a real difference. Every line I write, every UI I design, and every problem I solve brings me one step 
+                        closer to that vision.
+                    </p>
+
+                    <div class="about-details">
+                        <div class="about-detail-item">
+                            <span class="about-detail-icon">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#5E2B5C" stroke-width="2"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 2 6 2 9 0v-5"/></svg>
+                            </span>
+                            <span><strong>Education:</strong> BS Software Engineering @ JUW</span>
+                        </div>
+                        <div class="about-detail-item">
+                            <span class="about-detail-icon">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#5E2B5C" stroke-width="2"><circle cx="12" cy="8" r="4"/><path d="M20 21a8 8 0 1 0-16 0"/></svg>
+                            </span>
+                            <span><strong>Interests:</strong> Web Dev, UI/UX, AI, Problem Solving</span>
+                        </div>
+                        <div class="about-detail-item">
+                            <span class="about-detail-icon">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#5E2B5C" stroke-width="2"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                            </span>
+                            <span><strong>Leadership:</strong> GDGoC Content Team Lead | Former Dramatic Society President</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================================ -->
+    <!-- STATISTICS SECTION                                          -->
+    <!-- ============================================================ -->
+    <section class="stats section" id="stats" aria-label="Key statistics">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-card animate-reveal">
+                    <span class="stat-number" data-target="3.89" data-decimal="2">0.00</span>
+                    <span class="stat-label">CGPA</span>
+                </div>
+                <div class="stat-card animate-reveal">
+                    <span class="stat-number" data-target="4">0</span>
+                    <span class="stat-label">Projects</span>
+                </div>
+                <div class="stat-card animate-reveal">
+                    <span class="stat-number" data-target="5">0</span>
+                    <span class="stat-label">Certifications</span>
+                </div>
+                <div class="stat-card animate-reveal">
+                    <span class="stat-number" data-target="3">0</span>
+                    <span class="stat-label">Leadership Roles</span>
+                </div>
+                <div class="stat-card animate-reveal">
+                    <span class="stat-number" data-target="10">0</span>
+                    <span class="stat-label">Technologies</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================================ -->
+    <!-- SKILLS SECTION                                             -->
+    <!-- ============================================================ -->
+    <section class="skills section" id="skills" aria-label="Skills and technologies">
+        <div class="container">
+            <div class="section-header animate-reveal">
+                <span class="section-tag">My Skills</span>
+                <h2 class="section-title">Technologies I <span class="text-gold">Work With</span></h2>
+                <div class="section-divider"></div>
+            </div>
+
+            <div class="skills-categories">
+                <!-- Programming Languages -->
+                <div class="skill-category animate-reveal">
+                    <h3 class="skill-category-title">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#5E2B5C" stroke-width="2"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+                        Programming Languages
+                    </h3>
+                    <div class="skills-cloud">
+                        <span class="skill-bubble" style="--bubble-delay: 0s;">Java</span>
+                        <span class="skill-bubble" style="--bubble-delay: 0.1s;">Python</span>
+                        <span class="skill-bubble" style="--bubble-delay: 0.2s;">JavaScript</span>
+                        <span class="skill-bubble" style="--bubble-delay: 0.3s;">PHP</span>
+                        <span class="skill-bubble" style="--bubble-delay: 0.4s;">HTML</span>
+                        <span class="skill-bubble" style="--bubble-delay: 0.5s;">CSS</span>
+                    </div>
+                </div>
+
+                <!-- Frameworks -->
+                <div class="skill-category animate-reveal">
+                    <h3 class="skill-category-title">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#5E2B5C" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+                        Frameworks &amp; Libraries
+                    </h3>
+                    <div class="skills-cloud">
+                        <span class="skill-bubble" style="--bubble-delay: 0s;">React</span>
+                        <span class="skill-bubble learning" style="--bubble-delay: 0.15s;">MERN Stack <small>Learning</small></span>
+                    </div>
+                </div>
+
+                <!-- Database -->
+                <div class="skill-category animate-reveal">
+                    <h3 class="skill-category-title">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#5E2B5C" stroke-width="2"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"/><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/></svg>
+                        Database
+                    </h3>
+                    <div class="skills-cloud">
+                        <span class="skill-bubble" style="--bubble-delay: 0s;">MySQL</span>
+                    </div>
+                </div>
+
+                <!-- Tools -->
+                <div class="skill-category animate-reveal">
+                    <h3 class="skill-category-title">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#5E2B5C" stroke-width="2"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
+                        Tools &amp; Platforms
+                    </h3>
+                    <div class="skills-cloud">
+                        <span class="skill-bubble" style="--bubble-delay: 0s;">Figma</span>
+                        <span class="skill-bubble" style="--bubble-delay: 0.1s;">JIRA</span>
+                        <span class="skill-bubble" style="--bubble-delay: 0.2s;">Notion</span>
+                        <span class="skill-bubble" style="--bubble-delay: 0.3s;">XAMPP</span>
+                    </div>
+                </div>
+
+                <!-- AI -->
+                <div class="skill-category animate-reveal">
+                    <h3 class="skill-category-title">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#5E2B5C" stroke-width="2"><path d="M12 2a8 8 0 0 0-8 8c0 5 8 12 8 12s8-7 8-12a8 8 0 0 0-8-8z"/><circle cx="12" cy="10" r="3"/></svg>
+                        AI &amp; Emerging
+                    </h3>
+                    <div class="skills-cloud">
+                        <span class="skill-bubble" style="--bubble-delay: 0s;">Claude AI</span>
+                        <span class="skill-bubble" style="--bubble-delay: 0.1s;">Prompt Engineering</span>
+                        <span class="skill-bubble" style="--bubble-delay: 0.2s;">AI-Assisted Dev</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================================ -->
+    <!-- EDUCATION SECTION                                           -->
+    <!-- ============================================================ -->
+    <section class="education section" id="education" aria-label="Education timeline">
+        <div class="container">
+            <div class="section-header animate-reveal">
+                <span class="section-tag">Education</span>
+                <h2 class="section-title">My Academic <span class="text-gold">Journey</span></h2>
+                <div class="section-divider"></div>
+            </div>
+
+            <div class="timeline">
+                <div class="timeline-line"></div>
+
+                <div class="timeline-item animate-reveal">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-card">
+                        <div class="timeline-year">2024 – Present</div>
+                        <h3 class="timeline-title">BS Software Engineering</h3>
+                        <p class="timeline-institution">Jinnah University for Women, Karachi</p>
+                        <div class="timeline-cgpa">
+                            <span class="cgpa-badge">CGPA: 3.89 / 4.0</span>
+                        </div>
+                        <p class="timeline-desc">
+                            Pursuing a comprehensive degree in Software Engineering with coursework in data structures, 
+                            algorithms, web development, database systems, and software design. Actively engaged in 
+                            research, projects, and leadership activities.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="timeline-item timeline-right animate-reveal">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-card">
+                        <div class="timeline-year">2021 – 2023</div>
+                        <h3 class="timeline-title">HSC Pre-Engineering</h3>
+                        <p class="timeline-institution">Sir Syed Govt Girls College</p>
+                        <div class="timeline-cgpa">
+                            <span class="cgpa-badge">Grade: A</span>
+                        </div>
+                        <p class="timeline-desc">
+                            Completed Higher Secondary Certificate in Pre-Engineering with distinction. Built a strong 
+                            foundation in mathematics, physics, and chemistry that would later inform my analytical 
+                            approach to software engineering.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================================ -->
+    <!-- PROJECTS SECTION                                           -->
+    <!-- ============================================================ -->
+    <section class="projects section" id="projects" aria-label="Projects portfolio">
+        <div class="container">
+            <div class="section-header animate-reveal">
+                <span class="section-tag">Projects</span>
+                <h2 class="section-title">Featured <span class="text-gold">Work</span></h2>
+                <div class="section-divider"></div>
+            </div>
+
+            <div class="projects-grid">
+                <!-- Project 1 - Timetable Management System -->
+                <div class="project-card animate-reveal" data-project="1">
+                    <div class="project-image">
+                        <div class="project-image-placeholder" style="background: linear-gradient(135deg, #5E2B5C20, #C8A24D20);">
+                            <div class="project-animated-illustration project-illustration-timetable">
+                            <p style="font-family:cursive; color: rgb(42, 0, 139); font-size: larger;">Timetable Management System</p>
+                            </div>
+                        </div>
+                        <div class="project-overlay">
+                            <div class="project-links">
+                                <a href="https://github.com/anumsuffa123/Time-table-Management-System" class="project-link-btn" aria-label="View GitHub repository">
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <div class="project-tags">
+                            <span class="project-tag">PHP</span>
+                            <span class="project-tag">MySQL</span>
+                            <span class="project-tag">HTML/CSS</span>
+                            <span class="project-tag">XAMPP</span>
+                        </div>
+                        <h3 class="project-title">Timetable Management System</h3>
+                        <p class="project-desc">
+                            A dynamic web application for managing academic schedules, courses, teacher assignments, 
+                            and classroom allocations with integrated database filtering capabilities.
+                        </p>
+                        <ul class="project-features">
+                            <li>Dynamic schedule management</li>
+                            <li>Database integration</li>
+                            <li>Advanced filtering</li>
+                        </ul>
+                    </div>
+                </div>
+
+<!----Project 2 - Matching tile game-->
+                <div class="project-card animate-reveal" data-project="2">
+                    <div class="project-image">
+                        <div class="project-image-placeholder" style="background: linear-gradient(135deg, #8E6AA720, #C8A24D30);">
+                            <div class="project-animated-illustration project-illustration-restaurant">
+                            <p style="font-family:cursive; color: rgb(42, 0, 139); font-size: larger;">Matching Tile Game</p>
+                            </div>
+                        </div>
+                        <div class="project-overlay">
+                            <div class="project-links">
+                                <a href="https://github.com/anumsuffa123/Matching-Tile-Game" class="project-link-btn" aria-label="View GitHub repository">
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+                                </a>
+                                
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <div class="project-tags">
+                            <span class="project-tag">Python</span>
+                            <span class="project-tag">GUI</span>
+                            <span class="project-tag">Tkinter</span>
+                        </div>
+                        <h3 class="project-title">Matching Tile Game</h3>
+                        <p class="project-desc">
+                            A classic memory-based tile matching game developed in Python, where players flip tiles to
+                            find and match identical pairs. The game enhances logical thinking and memory skills
+                            while demonstrating event handling, game state management, and interactive GUI development.
+                        </p>
+                        <ul class="project-features">
+                            <li>Interactive tile-flipping gameplay</li>
+                            <li>Randomized tile placement</li>
+                            <li>Memory-based puzzle mechanics</li>
+                            <li>Score/Move tracking</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Project 3 - Chase-the-Thief -->
+                <div class="project-card animate-reveal" data-project="3">
+                    <div class="project-image">
+                        <div class="project-image-placeholder" style="background: linear-gradient(135deg, #5E2B5C30, #8E6AA720);">
+                            <div class="project-animated-illustration project-illustration-game">
+                            <p style="font-family:cursive; color: rgb(42, 0, 139); font-size: larger;">Chase the Thief</p>
+
+                            </div>
+                        </div>
+                        <div class="project-overlay">
+                            <div class="project-links">
+                                <a href="https://github.com/anumsuffa123/Chase-the-Thief" class="project-link-btn" aria-label="View GitHub repository">
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <div class="project-tags">
+                            <span class="project-tag">Java</span>
+                            <span class="project-tag">OOP</span>
+                            <span class="project-tag">Game Dev</span>
+                        </div>
+                        <h3 class="project-title">Chase-the-Thief</h3>
+                        <p class="project-desc">
+                            A Pac-Man inspired interactive game built with Java and Object-Oriented Programming principles, 
+                            featuring character movement, collision detection, and real-time scoring logic.
+                        </p>
+                        <ul class="project-features">
+                            <li>OOP design patterns</li>
+                            <li>Collision detection</li>
+                            <li>Real-time game state</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Project 4 -->
+                <div class="project-card animate-reveal" data-project="4">
+                    <div class="project-image">
+                        <div class="project-image-placeholder" style="background: linear-gradient(135deg, #8E6AA730, #5E2B5C20);">
+                        <p style="font-family:cursive; color: rgb(42, 0, 139); font-size: larger;">Paintify</p>
+
+                        </div>
+                        <div class="project-overlay">
+                            <div class="project-links">
+                                <a href="https://github.com/anumsuffa123/Paintify" class="project-link-btn" aria-label="View GitHub repository">
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <div class="project-tags">
+                            <span class="project-tag">Python</span>
+                            <span class="project-tag">DSA</span>
+                            <span class="project-tag">GUI</span>
+                        </div>
+                        <h3 class="project-title">Paint Application</h3>
+                        <p class="project-desc">
+                            A GUI-based paint application developed in Python using Data Structures and Algorithms, 
+                            enabling free-hand sketching and core painting operations with an intuitive interface.
+                        </p>
+                        <ul class="project-features">
+                            <li>GUI interface</li>
+                            <li>Free-hand sketching</li>
+                            <li>DSA-powered operations</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================================ -->
+    <!-- CERTIFICATIONS SECTION                                     -->
+    <!-- ============================================================ -->
+    <section class="certifications section" id="certifications" aria-label="Certifications and credentials">
+        <div class="container">
+            <div class="section-header animate-reveal">
+                <span class="section-tag">Certifications</span>
+                <h2 class="section-title">Credentials That <span class="text-gold">Validate</span></h2>
+                <div class="section-divider"></div>
+            </div>
+
+            <div class="certs-scroll">
+                <div class="certs-track">
+                    <div class="cert-card animate-reveal">
+                        <div class="cert-icon">
+                            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#C8A24D" stroke-width="1.5"><circle cx="12" cy="8" r="4"/><path d="M20 21a8 8 0 1 0-16 0"/></svg>
+                        </div>
+                        <a href="claude101.jpeg">
+                        <h3 class="cert-title">Claude 101</h3>
+                        <p class="cert-issuer">Anthropic</p>
+                        <div class="cert-hover-reveal">
+                            <p>Generative AI fundamentals and practical applications using Claude.</p>
+                        </div></a>
+                    </div>
+
+                    <div class="cert-card animate-reveal">
+                        <div class="cert-icon">
+                            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#C8A24D" stroke-width="1.5"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                        </div>
+                        <a href="prompting essentials.jpeg">
+                        <h3 class="cert-title">Google Prompting Essentials</h3>
+                        <p class="cert-issuer">Coursera / Google</p>
+                        <div class="cert-hover-reveal">
+                            <p>Specialization in effective prompt engineering for AI systems.</p>
+                        </div></a>
+                    </div>
+
+                    <div class="cert-card animate-reveal">
+                        <div class="cert-icon">
+                            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#C8A24D" stroke-width="1.5"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+                        </div>
+                        <a href="UX.png">
+                        <h3 class="cert-title">Foundations of UX Design</h3>
+                        <p class="cert-issuer">Coursera / Google</p>
+                        <div class="cert-hover-reveal">
+                            <p>User-centered design principles, wireframing, prototyping, and usability testing.</p>
+                        </div></a>
+                    </div>
+
+                    <div class="cert-card animate-reveal">
+                        <div class="cert-icon">
+                            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#C8A24D" stroke-width="1.5"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><polyline points="3.27 6.96 12 12.01 20.73 6.96"/><line x1="12" y1="22.08" x2="12" y2="12"/></svg>
+                        </div>
+                        <a href="digitalmarketing.jpeg">
+                        <h3 class="cert-title">Digital Marketing &amp; E-Commerce</h3>
+                        <p class="cert-issuer">Coursera / Google</p>
+                        <div class="cert-hover-reveal">
+                            <p>Foundations of digital marketing strategies and e-commerce platforms.</p>
+                        </div></a>
+                    </div>
+
+                    <div class="cert-card animate-reveal">
+                        <div class="cert-icon">
+                            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#C8A24D" stroke-width="1.5"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 2 6 2 9 0v-5"/></svg>
+                        </div>
+                        <a href="jtech.jpeg">
+                        <h3 class="cert-title">JTECH 2025</h3>
+                        <p class="cert-issuer">Jinnah University for Women</p>
+                        <div class="cert-hover-reveal">
+                            <p>Certificate of Appreciation — Event Management Team for university tech event.</p>
+                        </div></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================================ -->
+    <!-- LEADERSHIP SECTION                                         -->
+    <!-- ============================================================ -->
+    <section class="leadership section" id="leadership" aria-label="Leadership and activities">
+        <div class="container">
+            <div class="section-header animate-reveal">
+                <span class="section-tag">Leadership</span>
+                <h2 class="section-title">Leading with <span class="text-gold">Purpose</span></h2>
+                <div class="section-divider"></div>
+            </div>
+
+            <div class="leadership-grid">
+                <div class="leadership-card animate-reveal">
+                    <div class="leadership-icon-wrapper" style="background: linear-gradient(135deg, #5E2B5C15, #8E6AA715);">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#5E2B5C" stroke-width="1.5"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+                    </div>
+                    <div class="leadership-role">Lead</div>
+                    <h3 class="leadership-title">Content Management Team</h3>
+                    <p class="leadership-org">GDGoC JUW</p>
+                    <p class="leadership-desc">
+                        Managing content strategy, curating technical resources, and coordinating team efforts 
+                        for community events at Google Developer Groups on Campus.
+                    </p>
+                </div>
+
+                <div class="leadership-card animate-reveal">
+                    <div class="leadership-icon-wrapper" style="background: linear-gradient(135deg, #C8A24D15, #8E6AA715);">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#C8A24D" stroke-width="1.5"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+                    </div>
+                    <div class="leadership-role">President</div>
+                    <h3 class="leadership-title">Dramatic Society</h3>
+                    <p class="leadership-org">Jinnah University for Women</p>
+                    <p class="leadership-desc">
+                        Leading event planning, team management, and university-wide theatrical productions. 
+                        Fostering creativity and collaboration among members.
+                    </p>
+                </div>
+
+                <div class="leadership-card animate-reveal">
+                    <div class="leadership-icon-wrapper" style="background: linear-gradient(135deg, #8E6AA715, #5E2B5C15);">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#8E6AA7" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                    </div>
+                    <div class="leadership-role">Member</div>
+                    <h3 class="leadership-title">Event Management Team</h3>
+                    <p class="leadership-org">JTECH 2025, JUW</p>
+                    <p class="leadership-desc">
+                        Coordinating logistics and execution for one of the largest university tech events, 
+                        ensuring seamless operations and memorable experiences.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================================ -->
+    <!-- WHY HIRE ME SECTION                                        -->
+    <!-- ============================================================ -->
+    <section class="why-hire section" id="why-hire" aria-label="Why hire me">
+        <div class="container">
+            <div class="section-header animate-reveal">
+                <span class="section-tag">Why Hire Me</span>
+                <h2 class="section-title">What I <span class="text-gold">Bring</span> to the Table</h2>
+                <div class="section-divider"></div>
+            </div>
+
+            <div class="why-grid">
+                <div class="why-card animate-reveal">
+                    <div class="why-icon">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#5E2B5C" stroke-width="1.5"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg>
+                    </div>
+                    <h3 class="why-title">Fast Learner</h3>
+                    <p class="why-desc">
+                        I adapt quickly to new technologies and frameworks. Currently self-learning the MERN Stack while 
+                        maintaining a 3.89 CGPA — proof that I can learn fast without compromising quality.
+                    </p>
+                </div>
+
+                <div class="why-card animate-reveal">
+                    <div class="why-icon">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#5E2B5C" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
+                    </div>
+                    <h3 class="why-title">Problem Solver</h3>
+                    <p class="why-desc">
+                        From building a Pac-Man inspired game with collision detection to a paint app using DSA — 
+                        I love tackling complex problems and breaking them down into elegant solutions.
+                    </p>
+                </div>
+
+                <div class="why-card animate-reveal">
+                    <div class="why-icon">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#5E2B5C" stroke-width="1.5"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+                    </div>
+                    <h3 class="why-title">Leadership</h3>
+                    <p class="why-desc">
+                        Leading content strategy at GDGoC, directing productions as Dramatic Society President, 
+                        and coordinating major tech events — I know how to inspire and guide teams toward success.
+                    </p>
+                </div>
+
+                <div class="why-card animate-reveal">
+                    <div class="why-icon">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#5E2B5C" stroke-width="1.5"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+                    </div>
+                    <h3 class="why-title">Communication</h3>
+                    <p class="why-desc">
+                        Whether presenting at tech events, writing content strategies, or collaborating on code — 
+                        I communicate clearly, empathetically, and effectively across all channels.
+                    </p>
+                </div>
+
+                <div class="why-card animate-reveal">
+                    <div class="why-icon">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#5E2B5C" stroke-width="1.5"><path d="M4 21v-7"/> <path d="M8 21v-11"/> <path d="M12 21v-15"/> <path d="M16 21v-9"/> <path d="M20 21v-5"/><path d="M2 21h20"/></svg>
+                    </div>
+                    <h3 class="why-title">Team Collaboration</h3>
+                    <p class="why-desc">
+                        I thrive in collaborative environments. My leadership roles have taught me the value of 
+                        diverse perspectives, active listening, and working together toward a shared vision.
+                    </p>
+                </div>
+
+                <div class="why-card animate-reveal">
+                    <div class="why-icon">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#5E2B5C" stroke-width="1.5"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+                    </div>
+                    <h3 class="why-title">UI-Focused Development</h3>
+                    <p class="why-desc">
+                        I believe great software is both functional and beautiful. With a foundation in UX design 
+                        and a passion for clean interfaces, I build experiences users genuinely enjoy.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================================ -->
+    <!-- CONTACT SECTION                                            -->
+    <!-- ============================================================ -->
+    <section class="contact section" id="contact" aria-label="Contact me">
+        <div class="container">
+            <div class="section-header animate-reveal">
+                <span class="section-tag">Contact</span>
+                <h2 class="section-title">Let's <span class="text-gold">Create</span> Together</h2>
+                <div class="section-divider"></div>
+            </div>
+
+            <div class="contact-grid">
+                <div class="contact-info animate-reveal">
+                    <p class="contact-intro">
+                        I'm always open to new opportunities, collaborations, and conversations. 
+                        Whether you have a project in mind or just want to connect — I'd love to hear from you.
+                    </p>
+
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <div class="contact-item-icon">
+                                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#5E2B5C" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                            </div>
+                            <div>
+                                <span class="contact-item-label">Email</span>
+                                <a href="mailto:anamsuffa@gmail.com" class="contact-item-value">anamsuffa@gmail.com</a>
+                            </div>
+                        </div>
+
+                        <div class="contact-item">
+                            <div class="contact-item-icon">
+                                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#5E2B5C" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.362 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.338 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                            </div>
+                            <div>
+                                <span class="contact-item-label">Phone</span>
+                                <a href="tel:+923462605218" class="contact-item-value">+92 346 2605218</a>
+                            </div>
+                        </div>
+
+                        <div class="contact-item">
+                            <div class="contact-item-icon">
+                                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#5E2B5C" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                            </div>
+                            <div>
+                                <span class="contact-item-label">Location</span>
+                                <span class="contact-item-value">Karachi, Pakistan</span>
+                            </div>
+                        </div>
+
+                        <div class="contact-item">
+                            <div class="contact-item-icon">
+                                <svg width="22" height="22" viewBox="0 0 24 24" fill="#5E2B5C"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+                            </div>
+                            <div>
+                                <span class="contact-item-label">LinkedIn</span>
+                                <a href="https://linkedin.com/in/anum-suffa" target="_blank" rel="noopener noreferrer" class="contact-item-value">linkedin.com/in/anum-suffa</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <form class="contact-form animate-reveal" id="contactForm" novalidate aria-label="Contact form">
+                    <div class="form-group">
+                        <label for="formName" class="form-label">Your Name</label>
+                        <input type="text" id="formName" name="name" class="form-input" placeholder="Enter your name" required autocomplete="name">
+                        <span class="form-error" role="alert"></span>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="formEmail" class="form-label">Your Email</label>
+                        <input type="email" id="formEmail" name="email" class="form-input" placeholder="Enter your email" required autocomplete="email">
+                        <span class="form-error" role="alert"></span>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="formSubject" class="form-label">Subject</label>
+                        <input type="text" id="formSubject" name="subject" class="form-input" placeholder="What's this about?" required>
+                        <span class="form-error" role="alert"></span>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="formMessage" class="form-label">Message</label>
+                        <textarea id="formMessage" name="message" class="form-input form-textarea" placeholder="Tell me about your project or idea..." rows="5" required></textarea>
+                        <span class="form-error" role="alert"></span>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary btn-submit">
+                        <span>Send Message</span>
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"/><path d="M22 2 15 22l-4-9-9-4Z"/></svg>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================================ -->
+    <!-- FOOTER                                                     -->
+    <!-- ============================================================ -->
+    <footer class="footer" role="contentinfo">
+        <div class="container">
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <a href="#hero" class="footer-logo">Anum Suffa</a>
+                    <p class="footer-tagline">Crafting digital experiences with code &amp; creativity.</p>
+                </div>
+
+                <div class="footer-links">
+                    <a href="#about" class="footer-link">About</a>
+                    <a href="#projects" class="footer-link">Projects</a>
+                    <a href="#certifications" class="footer-link">Certifications</a>
+                    <a href="#contact" class="footer-link">Contact</a>
+                </div>
+
+                <div class="footer-social">
+                    <a href="mailto:anamsuffa@gmail.com" class="footer-social-link" aria-label="Email">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M2 4l10 8 10-8"/></svg>
+                    </a>
+                    <a href="https://linkedin.com/in/anum-suffa" target="_blank" rel="noopener noreferrer" class="footer-social-link" aria-label="LinkedIn">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+                    </a>
+                    <a href="tel:+923462605218" class="footer-social-link" aria-label="Phone">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.362 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.338 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                    </a>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p class="footer-copy">&copy; 2025 Anum Suffa. Crafted with <span class="footer-heart">&hearts;</span><span class="footer-code"></></span></p>
+            </div>
+        </div>
+
+        <button class="back-to-top" id="backToTop" aria-label="Back to top">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="19" x2="12" y2="5"/><polyline points="5 12 12 5 19 12"/></svg>
+        </button>
+    </footer>
+
+    <!-- ============================================================ -->
+    <!-- SCROLL PROGRESS INDICATOR                                   -->
+    <!-- ============================================================ -->
+    <div class="scroll-progress" id="scrollProgress" role="progressbar" aria-valuenow="0" aria-valuemin="0" aria-valuemax="100">
+        <div class="scroll-progress-bar"></div>
+    </div>
+
+    <!-- ============================================================ -->
+    <!-- JAVASCRIPT                                                 -->
+    <!-- ============================================================ -->
+    <script src="script.js" defer></script>
+</body>
+</html>
+
